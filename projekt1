@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projekt1</title>
+<style>
+    body{
+        background-color: plum;
+        text-align: center;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        padding: 50px;
+        margin: 30xp;
+    }
+    h1{
+        color: blueviolet;
+    }
+    h2{
+        color: darkmagenta
+    }
+</style>
+</head>
+<body>
+    <h1>Szia bbygurl 💕</h1>
+    <h2>Luv U 😻</h2>
+</body>
+</html>
